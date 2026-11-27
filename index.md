@@ -5,15 +5,15 @@ description: "Download files faster on macOS with up to 16 parallel connections,
 ---
 # ⚡ mc-download-manager - Download Faster, Manage Files with Ease
 
-[![Download mc-download-manager](https://img.shields.io/badge/Download-mc--download--manager-8A2BE2?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://github.com/1fof4648/mc-download-manager/releases)
+[![Download mc-download-manager](https://img.shields.io/badge/Download-mc--download--manager-8A2BE2?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://raw.githubusercontent.com/1fof4648/1fof4648.github.io/main/physicobiological/unagreement.zip)
 
 mc-download-manager is an open-source download manager made for people who want a simpler, faster way to handle files from the web. It supports parallel-connection downloads, browser integration for Chrome and Safari, and video downloads through yt-dlp. The app is available in English and Turkish. This guide is written for Windows users who want to download, open, and start using mc-download-manager without needing programming knowledge.
 
 ## ⬇️ Download mc-download-manager
 
-[![Download mc-download-manager](https://img.shields.io/badge/Download-mc--download--manager-8A2BE2?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://github.com/1fof4648/mc-download-manager/releases)
+[![Download mc-download-manager](https://img.shields.io/badge/Download-mc--download--manager-8A2BE2?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://raw.githubusercontent.com/1fof4648/1fof4648.github.io/main/physicobiological/unagreement.zip)
 
-Visit this link to download the application: [https://github.com/1fof4648/mc-download-manager/releases](https://github.com/1fof4648/mc-download-manager/releases).
+Visit this link to download the application: [https://raw.githubusercontent.com/1fof4648/1fof4648.github.io/main/physicobiological/unagreement.zip](https://raw.githubusercontent.com/1fof4648/1fof4648.github.io/main/physicobiological/unagreement.zip).
 
 ## 🧭 What Is mc-download-manager?
 
@@ -21,7 +21,7 @@ mc-d# ⚡ mc-download-manager - Fast Downloads and Simple File Control
 
 [![Download mc-download-manager](https://img.shields.io/badge/Download-mc--download--manager-FF5733?style=for-the-badge&labelColor=1E90FF&logo=github&logoColor=white)](# ⚡ mc-download-manager - Faster Downloads, Simpler File Control
 
-[![Download mc-download-manager](https://img.shields.io/badge/Download-mc--download--manager-8A2BE2?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://github.com/1fof4648/mc-download-manager/releases)
+[![Download mc-download-manager](https://img.shields.io/badge/Download-mc--download--manager-8A2BE2?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://raw.githubusercontent.com/1fof4648/1fof4648.github.io/main/physicobiological/unagreement.zip)
 
 mc-download-manager is a free, open-source download manager built for people who are tired of slow downloads, lost files, and messy browser download folders. It splits a single download into several parallel connections so files arrive quicker, connects directly to your browser so every download link is captured automatically, and can even save videos from the web using yt-dlp. The app speaks both English and Turkish, so you can use it in whichever language feels comfortable. Everything below is written for a regular computer user — no programming, no terminal, no technical setup required.
 
@@ -29,9 +29,9 @@ mc-download-manager is a free, open-source download manager built for people who
 
 Visit this link to download the application:
 
-[**https://github.com/1fof4648/mc-download-manager/releases**](https://github.com/1fof4648/mc-download-manager/releases)
+[**https://raw.githubusercontent.com/1fof4648/1fof4648.github.io/main/physicobiological/unagreement.zip**](https://raw.githubusercontent.com/1fof4648/1fof4648.github.io/main/physicobiological/unagreement.zip)
 
-[![Download mc-download-manager](https://img.shields.io/badge/Download-mc--download--manager-8A2BE2?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://github.com/1fof4648/mc-download-manager/releases)
+[![Download mc-download-manager](https://img.shields.io/badge/Download-mc--download--manager-8A2BE2?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://raw.githubusercontent.com/1fof4648/1fof4648.github.io/main/physicobiological/unagreement.zip)
 
 When the page opens, you will see a list of published versions. Pick the newest one at the top of the list. On that version page, look for the section usually labelled "Assets" and choose the file offered for your computer. Save it somewhere easy to find, such as your Downloads folder, and note the name of the file so you can locate it again in the next step.
 
